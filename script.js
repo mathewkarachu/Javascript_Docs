@@ -263,8 +263,8 @@ output:orangesoranges
 
 //--------.slice(startindex, endindex(exclusive))--------
 
-const name = "Mathew Karachu";
-/**
+/**const name = "Mathew Karachu";
+
  * console.log(name.slice(0,5));
 // output:Mathe;
 console.log(name.slice(-1));
@@ -276,6 +276,12 @@ console.log(name.slice(-5,-1));
 output:rach
 
  */
+/**
+ *  let fruits = ["apples","oranges","mangoes","bananas"];
+ console.log(fruits.slice(-2));
+ output:[ 'mangoes', 'bananas' ]
+ */
+
 
 
 
