@@ -242,3 +242,7 @@ const javascriptObj = JSON.parse(json);
 console.log(javascriptObj);
 
 { name: 'karachu', age: 18, class: 'pp1' }*/
+ //                        -------------------------STRING METHODS---------------------
+ //-------.substring(start index, endindex)------------
+ const name = "Mathew Karachu";
+ console.log(name.substring(0,5))// the wnd index is exclusive thats why w is missing
