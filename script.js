@@ -336,3 +336,12 @@ this repeats every two seconds
 },1000)
 output:this shows after a second
  */
+//to clear b4 time use clearTimeout();
+
+ /**
+  * const tmId = setTimeout(()=>{
+  console.log("this shows after 3 second");
+},3000);
+clearTimeout(tmId);
+output:the code wont run  its stopped before executing
+  */
