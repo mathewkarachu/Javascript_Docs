@@ -263,8 +263,8 @@ output:orangesoranges
 
 //--------.slice(startindex, endindex(exclusive))--------
 
-const name = "Mathew Karachu";
-/**
+/**const name = "Mathew Karachu";
+
  * console.log(name.slice(0,5));
 // output:Mathe;
 console.log(name.slice(-1));
@@ -276,6 +276,12 @@ console.log(name.slice(-5,-1));
 output:rach
 
  */
+/**
+ *  let fruits = ["apples","oranges","mangoes","bananas"];
+ console.log(fruits.slice(-2));
+ output:[ 'mangoes', 'bananas' ]
+ */
+
 
 
 
@@ -294,3 +300,28 @@ console.log(name.substring(0));
 output:Mathew Karachu
 
   */
+ /**
+  * -----------setInterval(function,delay)
+  * repeatedly runs a function at a fixed time delay (measured in milliseconds) until you stop it.
+  */
+  /**
+   * setInterval(()=>{
+  console.log("this repeats every two seconds");
+  }
+  //output:this repeats every two minutes in an infinite loop 
+ //to stop it after 2 seconds we createuse clearInterval() method
+   */
+/**
+ * let count = 0;
+const timer =  setInterval(()=>{
+  console.log("this repeats every two seconds");
+  count++;
+  if(count ===2){
+    clearInterval(timer);
+  }
+ },2000);
+
+output:
+this repeats every two seconds
+this repeats every two seconds
+ */
