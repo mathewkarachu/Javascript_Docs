@@ -243,6 +243,54 @@ console.log(javascriptObj);
 
 { name: 'karachu', age: 18, class: 'pp1' }*/
  //                        -------------------------STRING METHODS---------------------
+
+
+ //-----.repeat(number of time to repeat)-------
+ /**
+  * let name;
+ name = "m".repeat(3);
+console.log(name);
+output:mmm
+  */
+
+
+/**
+ *          FOR AN ARRAY
+ * let fruits = ["apples","oranges","mangoes","bananas"];
+console.log(fruits[1].repeat(2));
+output:orangesoranges
+ */
+
+//--------.slice(startindex, endindex(exclusive))--------
+
+const name = "Mathew Karachu";
+/**
+ * console.log(name.slice(0,5));
+// output:Mathe;
+console.log(name.slice(-1));
+
+//output:u
+
+
+console.log(name.slice(-5,-1));
+output:rach
+
+ */
+
+
+
+
+
+
+
  //-------.substring(start index, endindex)------------
- const name = "Mathew Karachu";
+ /**
+  * const name = "Mathew Karachu";
  console.log(name.substring(0,5))// the wnd index is exclusive thats why w is missing
+
+output:Mathe;
+
+console.log(name.substring(0));
+output:Mathew Karachu
+
+  */
